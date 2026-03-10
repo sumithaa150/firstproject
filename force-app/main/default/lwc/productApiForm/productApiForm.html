@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="Product API Integration">
+        <lightning-input label="Product Name" value={name} onchange={handleName}> </lightning-input>
+        <lightning-input type="number" label="Year" onchange={handleYear}> </lightning-input>
+        <lightning-input type="number" label="Price" step="0.01" onchange={handlePrice}> </lightning-input>
+        <lightning-input label="CPU Model" onchange={handleCPU}> </lightning-input>
+        <lightning-input label="Hard Disk Size" onchange={handleDisk}>  </lightning-input>
+        <lightning-button label="Submit" variant="brand" onclick={handleSubmit}> </lightning-button>
+        <template if:true={responseData}>
+            <p><strong>ID:</strong> {responseData.id}</p>
+            <p><strong>Name:</strong> {responseData.name}</p>
+            <p><strong>Created At:</strong> {formattedDate}</p>
+            <p><strong>Year:</strong> {responseData.data.year}</p>
+            <p><strong>Price:</strong> {responseData.data.price}</p>
+            <p><strong>CPU Model:</strong> {responseData.data.cpuModel}</p>
+            <p><strong>Hard Disk Size:</strong> {responseData.data.hardDiskSize}</p>
+        </template>
+        <template if:true={errorMessage}>
+            <p>{errorMessage}</p>
+        </template>
+    </lightning-card>
+</template>
+
