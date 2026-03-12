@@ -54,5 +54,3 @@ private class ProductIntegrationControllerTest {
         System.assertEquals('1 TB', response.data.hardDiskSize);
     }
 }
-
-
