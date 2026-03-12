@@ -1,6 +1,6 @@
 public with sharing class AccountHandler {
 
-    public static void processAfterInsert(List<Account> newList) {
+    /*public static void processAfterInsert(List<Account> newList) {
 
         List<Id> hotAccountIds = new List<Id>();
 
@@ -35,4 +35,6 @@ public with sharing class AccountHandler {
             update accountsToUpdate;
         }
     }
+
+*/
 }

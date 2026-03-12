@@ -13,5 +13,3 @@ public with sharing class ProductCalloutService {
         return http.send(req);
     }
 }
-
-
